@@ -42,7 +42,7 @@ A comprehensive collection of code implementations covering the full spectrum of
 Clone the repository:
 
 ```bash
-git clone https://github.com/Himanshu-1703/Advanced_Rag_Codes.git
+git clone https://github.com/amarendra121195/Avance_RAG.git
 cd Advanced_Rag_Codes
 ```
 
